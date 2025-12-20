@@ -13,3 +13,6 @@ venv/
 
 # OS
 .DS_Store
+
+# ML model checkpoints
+backend/model/*.pth
